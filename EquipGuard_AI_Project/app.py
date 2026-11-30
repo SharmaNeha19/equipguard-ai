@@ -40,10 +40,9 @@ FEATURE_NAMES = [
     "Torque [Nm]",
     "Tool wear [min]"
 ]
-
-MODEL_PATH = "EquipGuard_AI_Project/models/predictive_maintenance_model.pkl"
-THRESHOLD_PATH = "EquipGuard_AI_Project/models/final_threshold.pkl"
-METRICS_PATH = "EquipGuard_AI_Project/models/metrics.json"
+MODEL_PATH = "models/predictive_maintenance_model.pkl"
+THRESHOLD_PATH = "models/final_threshold.pkl"
+METRICS_PATH = "models/metrics.json"
 
 NORMAL_LIMIT = 0.30
 
